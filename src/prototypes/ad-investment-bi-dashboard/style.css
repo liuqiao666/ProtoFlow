@@ -1,0 +1,267 @@
+@import "tailwindcss";
+
+.ad-investment-bi-dashboard {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(22, 119, 255, 0.14), transparent 24%),
+    radial-gradient(circle at top right, rgba(19, 194, 194, 0.12), transparent 26%),
+    linear-gradient(180deg, #f5f8ff 0%, #f7f9fc 38%, #eef3f8 100%);
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.ad-bi-shell {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 28px 24px 40px;
+}
+
+.ad-bi-topbar {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  padding: 28px;
+  background: linear-gradient(135deg, #0f3d91 0%, #1677ff 52%, #53a7ff 100%);
+  box-shadow: 0 18px 50px rgba(15, 61, 145, 0.24);
+}
+
+.ad-bi-topbar::after {
+  content: "";
+  position: absolute;
+  inset: auto -8% -40% auto;
+  width: 280px;
+  height: 280px;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.22), transparent 68%);
+  pointer-events: none;
+}
+
+.ad-bi-topbar__meta {
+  position: relative;
+  z-index: 1;
+}
+
+.ad-bi-topbar__title {
+  color: #fff;
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.ad-bi-topbar__desc {
+  margin-top: 8px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 14px;
+}
+
+.ad-bi-topbar__pulse {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.ad-bi-pulse-card {
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(12px);
+}
+
+.ad-bi-pulse-card__label {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+}
+
+.ad-bi-pulse-card__value {
+  margin-top: 8px;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.ad-bi-pulse-card__hint {
+  margin-top: 8px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 12px;
+}
+
+.ad-bi-card {
+  border-radius: 22px;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.05);
+}
+
+.ad-bi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 44px rgba(15, 23, 42, 0.08);
+}
+
+.ad-bi-card,
+.ad-bi-card:hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ad-bi-kpi-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.ad-bi-kpi-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(90deg, #1677ff 0%, #13c2c2 100%);
+}
+
+.ad-bi-kpi-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.ad-bi-kpi-subline {
+  display: flex;
+  gap: 16px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.ad-bi-kpi-subitem {
+  flex: 1;
+}
+
+.ad-bi-section-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.ad-bi-section-desc {
+  margin-top: 6px;
+  color: rgba(0, 0, 0, 0.45);
+  font-size: 13px;
+}
+
+.ad-bi-chart {
+  width: 100%;
+  min-height: 320px;
+}
+
+.ad-bi-chart--large {
+  min-height: 360px;
+}
+
+.ad-bi-list {
+  display: grid;
+  gap: 14px;
+}
+
+.ad-bi-list-item {
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: #f8fbff;
+  border: 1px solid rgba(22, 119, 255, 0.08);
+}
+
+.ad-bi-funnel {
+  display: grid;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.ad-bi-funnel-row {
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(22, 119, 255, 0.08), rgba(19, 194, 194, 0.06));
+  border: 1px solid rgba(22, 119, 255, 0.08);
+}
+
+.ad-bi-funnel-bar {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.06);
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.ad-bi-funnel-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #1677ff 0%, #13c2c2 100%);
+}
+
+.ad-bi-alert {
+  padding: 16px 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(250, 173, 20, 0.2);
+  background: linear-gradient(90deg, rgba(250, 173, 20, 0.12), rgba(255, 255, 255, 0.7));
+}
+
+.ad-bi-channel-legend {
+  display: grid;
+  gap: 12px;
+}
+
+.ad-bi-channel-legend__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ad-bi-channel-legend__left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ad-bi-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+}
+
+.ad-bi-table-note {
+  color: rgba(0, 0, 0, 0.45);
+  font-size: 12px;
+}
+
+@media (max-width: 1199px) {
+  .ad-bi-topbar__pulse {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .ad-bi-shell {
+    padding: 16px 16px 32px;
+  }
+
+  .ad-bi-topbar {
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .ad-bi-topbar__title {
+    font-size: 26px;
+  }
+
+  .ad-bi-topbar__pulse {
+    grid-template-columns: 1fr;
+  }
+
+  .ad-bi-chart,
+  .ad-bi-chart--large {
+    min-height: 280px;
+  }
+}

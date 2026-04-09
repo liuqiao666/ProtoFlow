@@ -1,0 +1,1593 @@
+nodes:
+  n1:
+    tag: div
+    text: 需求价值统计表 · 页面可视化
+    width: 214.766px
+    height: 34.5px
+    styleId: style_1
+  n2:
+    tag: br
+    styleId: style_2
+  n3:
+    tag: h1
+    children[1]: n2
+    text: 统一广告收入摊分规则 支撑高价值用户识别与投放反哺
+    _innerHTML: 统一广告收入摊分规则<br>支撑高价值用户识别与投放反哺
+    width: 1282px
+    height: 122.109px
+    styleId: style_3
+  n4:
+    tag: p
+    text: "这份页面把“需求价值统计表”转成了适合汇报、评审、沟通的可视化信息页。核心聚焦两件事：\n          一是把平台侧可信的广告变现平台名称稳定回填到用户明细；二是在统一渠道口径后，按展示次数占比完成用户收入摊分。"
+    width: 820px
+    height: 57.5938px
+    styleId: style_4
+  n5:
+    tag: span
+    text: 版本
+    height: 16.5px
+    width: 268px
+    styleId: style_5
+  n6:
+    tag: strong
+    text: V1.0
+    height: 26.0938px
+    width: 268px
+    styleId: style_6
+  n7:
+    tag: article
+    children[2]: n5,n6
+    width: 310px
+    height: 116.688px
+    styleId: style_7
+  n8:
+    tag: span
+    text: 日期
+    height: 16.5px
+    width: 268px
+    styleId: style_5
+  n9:
+    tag: strong
+    text: 2026-04-03
+    height: 26.0938px
+    width: 268px
+    styleId: style_6
+  n10:
+    tag: article
+    children[2]: n8,n9
+    width: 310px
+    height: 116.688px
+    styleId: style_7
+  n11:
+    tag: span
+    text: 需求面向人
+    height: 16.5px
+    width: 268px
+    styleId: style_5
+  n12:
+    tag: strong
+    text: 投放运营、投手
+    height: 26.0938px
+    width: 268px
+    styleId: style_6
+  n13:
+    tag: article
+    children[2]: n11,n12
+    width: 310px
+    height: 116.688px
+    styleId: style_7
+  n14:
+    tag: span
+    text: 当前状态
+    height: 16.5px
+    width: 268px
+    styleId: style_5
+  n15:
+    tag: br
+    styleId: style_8
+  n16:
+    tag: strong
+    children[1]: n15
+    text: 规则设计已明确 实际上线后价值待补充
+    _innerHTML: 规则设计已明确<br>实际上线后价值待补充
+    height: 52.1875px
+    width: 268px
+    styleId: style_6
+  n17:
+    tag: article
+    children[2]: n14,n16
+    width: 310px
+    height: 116.688px
+    styleId: style_7
+  n18:
+    tag: div
+    children[4]: n7,n10,n13,n17
+    width: 1282px
+    height: 116.688px
+    styleId: style_9
+  n19:
+    tag: section
+    children[4]: n1,n3,n4,n18
+    width: 1360px
+    height: 468.891px
+    styleId: style_10
+  n20:
+    tag: h2
+    text: 价值概览
+    width: 504px
+    height: 24px
+    styleId: style_11
+  n21:
+    tag: p
+    text: 先把问题、现状与上线收益压缩成一页可读内容，便于业务和数据团队快速对齐。
+    width: 504px
+    height: 23.7969px
+    styleId: style_12
+  n22:
+    tag: div
+    children[2]: n20,n21
+    width: 504px
+    height: 53.7969px
+    styleId: style_13
+  n23:
+    tag: div
+    text: 业务目标
+    width: 72px
+    height: 32.5px
+    styleId: style_14
+  n24:
+    tag: div
+    children[2]: n22,n23
+    width: 715.344px
+    height: 53.7969px
+    styleId: style_15
+  n25:
+    tag: h3
+    text: 需求对应业务场景
+    width: 312.672px
+    height: 22.5px
+    styleId: style_16
+  n26:
+    tag: p
+    text: 用于高价值用户识别、用户收入归因，以及反哺投放买量决策。
+    width: 312.672px
+    height: 49px
+    styleId: style_17
+  n27:
+    tag: article
+    children[2]: n25,n26
+    width: 350.672px
+    height: 144px
+    styleId: style_18
+  n28:
+    tag: h3
+    text: 现数据情况
+    width: 312.672px
+    height: 22.5px
+    styleId: style_16
+  n29:
+    tag: strong
+    text: 广告变现平台字段口径不稳定
+    styleId: style_19
+  n30:
+    tag: p
+    children[1]: n29
+    text: 用户侧 ，无法稳定按统一渠道摊分；平台侧已有更可信的广告收入总账与平台名称，但尚未统一回填至用户明细。
+    _innerHTML: "\n                  用户侧 <strong>广告变现平台字段口径不稳定</strong>，无法稳定按统一渠道摊分；平台侧已有更可信的广告收入总账与平台名称，但尚未统一回填至用户明细。\n                "
+    width: 312.672px
+    height: 73.5px
+    styleId: style_17
+  n31:
+    tag: article
+    children[2]: n28,n30
+    width: 350.672px
+    height: 144px
+    styleId: style_18
+  n32:
+    tag: h3
+    text: 预期上线后价值
+    width: 312.672px
+    height: 22.5px
+    styleId: style_16
+  n33:
+    tag: p
+    text: 建立“广告单元关联 + 平台名称回填 + 用户收入摊分”的统一规则，稳定产出用户真实广告收入，形成高价值用户分层与投放来源评分的统一底座。
+    width: 312.672px
+    height: 73.5px
+    styleId: style_17
+  n34:
+    tag: article
+    children[2]: n32,n33
+    width: 350.672px
+    height: 144px
+    styleId: style_18
+  n35:
+    tag: h3
+    text: 实际价值追踪
+    width: 312.672px
+    height: 22.5px
+    styleId: style_16
+  n36:
+    tag: p
+    text: 当前字段保留为“待上线后补充”，上线后可追加匹配率、回填率、对齐率与业务转化提升结果。
+    width: 312.672px
+    height: 49px
+    styleId: style_17
+  n37:
+    tag: article
+    children[2]: n35,n36
+    width: 350.672px
+    height: 144px
+    styleId: style_18
+  n38:
+    tag: div
+    children[4]: n27,n31,n34,n37
+    width: 715.344px
+    height: 302px
+    styleId: style_20
+  n39:
+    tag: strong
+    text: 核心矛盾
+    height: 38.5px
+    width: 110px
+    styleId: style_21
+  n40:
+    tag: p
+    text: 不是没有收入数据，而是没有一套稳定、统一、可解释的用户收入摊分规则。
+    width: 557.344px
+    height: 22.5px
+    styleId: style_22
+  n41:
+    tag: div
+    children[2]: n39,n40
+    width: 715.344px
+    styleId: style_23
+  n42:
+    tag: strong
+    text: 设计取向
+    height: 38.5px
+    width: 110px
+    styleId: style_21
+  n43:
+    tag: p
+    text: 平台侧收入总账负责回答“总收入是多少”，用户侧行为明细负责回答“收入应该分给谁”。
+    width: 557.344px
+    height: 45px
+    styleId: style_22
+  n44:
+    tag: div
+    children[2]: n42,n43
+    width: 715.344px
+    styleId: style_24
+  n45:
+    tag: div
+    children[2]: n41,n44
+    width: 715.344px
+    height: 211.5px
+    styleId: style_25
+  n46:
+    tag: section
+    children[3]: n24,n38,n45
+    width: 769.344px
+    height: 657.297px
+    styleId: style_26
+  n47:
+    tag: h2
+    text: 业务链路图
+    width: 511.422px
+    height: 24px
+    styleId: style_11
+  n48:
+    tag: p
+    text: 把原始文档中的 Mermaid 流程改成横向流程卡片，适合汇报时从左到右讲清主线。
+    width: 511.422px
+    height: 23.7969px
+    styleId: style_12
+  n49:
+    tag: div
+    children[2]: n47,n48
+    width: 511.422px
+    height: 53.7969px
+    styleId: style_13
+  n50:
+    tag: div
+    text: 主流程
+    width: 60px
+    height: 32.5px
+    styleId: style_14
+  n51:
+    tag: div
+    children[2]: n49,n50
+    width: 715.344px
+    height: 53.7969px
+    styleId: style_15
+  n52:
+    tag: span
+    text: "01"
+    height: 34px
+    width: 34px
+    styleId: style_27
+  n53:
+    tag: h3
+    text: 用户广告事件明细
+    width: 102px
+    height: 48px
+    styleId: style_28
+  n54:
+    tag: br
+    styleId: style_29
+  n55:
+    tag: p
+    children[1]: n54
+    text: 来源： bi_ods.ods_user_adjust_log_rt
+    _innerHTML: 来源：<br>bi_ods.ods_user_adjust_log_rt
+    width: 102px
+    height: 47.5938px
+    styleId: style_17
+  n56:
+    tag: article
+    children[3]: n52,n53,n55
+    width: 140px
+    height: 308.578px
+    styleId: style_30
+  n57:
+    tag: span
+    text: "02"
+    height: 34px
+    width: 34px
+    styleId: style_27
+  n58:
+    tag: h3
+    text: 广告单元关联
+    width: 102px
+    height: 24px
+    styleId: style_28
+  n59:
+    tag: p
+    text: 使用 ad_revenue_unit = ad_unit，叠加 dt、app_code、country_code 控制误关联。
+    width: 102px
+    height: 142.781px
+    styleId: style_17
+  n60:
+    tag: article
+    children[3]: n57,n58,n59
+    width: 140px
+    height: 308.578px
+    styleId: style_30
+  n61:
+    tag: span
+    text: "03"
+    height: 34px
+    width: 34px
+    styleId: style_27
+  n62:
+    tag: h3
+    text: 平台名称回填
+    width: 102px
+    height: 24px
+    styleId: style_28
+  n63:
+    tag: p
+    text: 将平台侧 ad_network_name 回填到用户侧新增字段 ad_network_name_fill。
+    width: 102px
+    height: 118.984px
+    styleId: style_17
+  n64:
+    tag: article
+    children[3]: n61,n62,n63
+    width: 140px
+    height: 308.578px
+    styleId: style_30
+  n65:
+    tag: span
+    text: "04"
+    height: 34px
+    width: 34px
+    styleId: style_27
+  n66:
+    tag: h3
+    text: 统一 bucket 摊分
+    width: 102px
+    height: 48px
+    styleId: style_28
+  n67:
+    tag: p
+    text: 按 dt + app_code + country_code + ad_network_name_fill + ad_revenue_unit 划分收入池。
+    width: 102px
+    height: 166.578px
+    styleId: style_17
+  n68:
+    tag: article
+    children[3]: n65,n66,n67
+    width: 140px
+    height: 308.578px
+    styleId: style_30
+  n69:
+    tag: span
+    text: "05"
+    height: 34px
+    width: 34px
+    styleId: style_27
+  n70:
+    tag: h3
+    text: 产出用户真实收入
+    width: 102px
+    height: 48px
+    styleId: style_28
+  n71:
+    tag: p
+    text: 先落 user_iaa_value，再沉淀 d0、d1、d3、d7 价值字段。
+    width: 102px
+    height: 118.984px
+    styleId: style_17
+  n72:
+    tag: article
+    children[3]: n69,n70,n71
+    width: 140px
+    height: 308.578px
+    styleId: style_30
+  n73:
+    tag: span
+    text: "06"
+    height: 34px
+    width: 34px
+    styleId: style_27
+  n74:
+    tag: h3
+    text: 支持投放反哺
+    width: 102px
+    height: 24px
+    styleId: style_28
+  n75:
+    tag: p
+    text: 用于高价值用户识别、安装来源回挂、投手买量决策和流量来源评分。
+    width: 102px
+    height: 118.984px
+    styleId: style_17
+  n76:
+    tag: article
+    children[3]: n73,n74,n75
+    width: 140px
+    height: 308.578px
+    styleId: style_30
+  n77:
+    tag: div
+    children[6]: n56,n60,n64,n68,n72,n76
+    width: 715.344px
+    height: 316.578px
+    styleId: style_31
+  n78:
+    tag: section
+    children[2]: n51,n77
+    width: 769.344px
+    height: 442.375px
+    styleId: style_32
+  n79:
+    tag: h2
+    text: 核心设计规则
+    width: 459.148px
+    height: 24px
+    styleId: style_11
+  n80:
+    tag: p
+    text: 把“关联、回填、bucket、摊分”四个技术关键点拆开表达，降低阅读门槛。
+    width: 459.148px
+    height: 23.7969px
+    styleId: style_12
+  n81:
+    tag: div
+    children[2]: n79,n80
+    width: 459.148px
+    height: 53.7969px
+    styleId: style_13
+  n82:
+    tag: div
+    text: 规则设计
+    width: 72px
+    height: 32.5px
+    styleId: style_14
+  n83:
+    tag: div
+    children[2]: n81,n82
+    width: 715.344px
+    height: 53.7969px
+    styleId: style_15
+  n84:
+    tag: h3
+    text: 1. 关联规则
+    width: 677.344px
+    height: 22.5px
+    styleId: style_33
+  n85:
+    tag: strong
+    text: bi_ods.ods_user_adjust_log_rt.ad_revenue_unit = bi_dwd.dwd_iaa_revenue_multiagg_hi.ad_unit
+    styleId: style_19
+  n86:
+    tag: strong
+    text: dt + app_code + country_code + ad_revenue_unit
+    styleId: style_19
+  n87:
+    tag: p
+    children[2]: n85,n86
+    text: "主键关系为 ，\n                  实际建议采用 组合关联。"
+    _innerHTML: "\n                  主键关系为\n                  <strong>bi_ods.ods_user_adjust_log_rt.ad_revenue_unit = bi_dwd.dwd_iaa_revenue_multiagg_hi.ad_unit</strong>，\n                  实际建议采用 <strong>dt + app_code + country_code + ad_revenue_unit</strong> 组合关联。\n                "
+    width: 677.344px
+    height: 73.5px
+    styleId: style_17
+  n88:
+    tag: article
+    children[2]: n84,n87
+    width: 715.344px
+    height: 142px
+    styleId: style_18
+  n89:
+    tag: h3
+    text: 2. 平台名称回填
+    width: 677.344px
+    height: 22.5px
+    styleId: style_33
+  n90:
+    tag: strong
+    text: ad_network_name_fill
+    styleId: style_19
+  n91:
+    tag: p
+    children[1]: n90
+    text: 用户明细新增字段 ，后续统一作为广告变现平台字段使用，不再依赖用户侧原始平台名称字段作为主口径。
+    _innerHTML: "\n                  用户明细新增字段 <strong>ad_network_name_fill</strong>，后续统一作为广告变现平台字段使用，不再依赖用户侧原始平台名称字段作为主口径。\n                "
+    width: 677.344px
+    height: 49px
+    styleId: style_17
+  n92:
+    tag: article
+    children[2]: n89,n91
+    width: 715.344px
+    height: 117.5px
+    styleId: style_18
+  n93:
+    tag: h3
+    text: 3. 统一 bucket
+    width: 677.344px
+    height: 22.5px
+    styleId: style_33
+  n94:
+    tag: strong
+    text: dt + app_code + country_code + ad_network_name_fill + ad_revenue_unit
+    styleId: style_19
+  n95:
+    tag: p
+    children[1]: n94
+    text: "bucket 设计为 ，\n                  代表同一天、同项目、同国家、同平台、同广告单元下的可分摊收入池。"
+    _innerHTML: "\n                  bucket 设计为 <strong>dt + app_code + country_code + ad_network_name_fill + ad_revenue_unit</strong>，\n                  代表同一天、同项目、同国家、同平台、同广告单元下的可分摊收入池。\n                "
+    width: 677.344px
+    height: 49px
+    styleId: style_17
+  n96:
+    tag: article
+    children[2]: n93,n95
+    width: 715.344px
+    height: 117.5px
+    styleId: style_18
+  n97:
+    tag: h3
+    text: 4. 用户收入摊分
+    width: 677.344px
+    height: 22.5px
+    styleId: style_33
+  n98:
+    tag: p
+    text: MVP 阶段采用按展示次数占比摊分，优先保证口径稳定和可解释，再考虑后续精细化权重。
+    width: 677.344px
+    height: 24.5px
+    styleId: style_17
+  n99:
+    tag: br
+    styleId: style_34
+  n100:
+    tag: div
+    children[1]: n99
+    text: 用户展示占比 = 用户展示次数 / bucket 总展示次数 用户真实广告收入 = bucket 真实广告收入 × 用户展示占比
+    _innerHTML: "\n                  用户展示占比 = 用户展示次数 / bucket 总展示次数<br>\n                  用户真实广告收入 = bucket 真实广告收入 × 用户展示占比\n                "
+    width: 677.344px
+    height: 78.3906px
+    styleId: style_35
+  n101:
+    tag: article
+    children[3]: n97,n98,n100
+    width: 715.344px
+    height: 183.391px
+    styleId: style_18
+  n102:
+    tag: div
+    children[4]: n88,n92,n96,n101
+    width: 715.344px
+    height: 602.391px
+    styleId: style_36
+  n103:
+    tag: section
+    children[2]: n83,n102
+    width: 769.344px
+    height: 728.188px
+    styleId: style_26
+  n104:
+    tag: h2
+    text: 涉及表与输出字段
+    width: 350px
+    height: 24px
+    styleId: style_11
+  n105:
+    tag: p
+    text: 左侧看数据来源角色，右侧看最终建议产出的核心字段。
+    width: 350px
+    height: 23.7969px
+    styleId: style_12
+  n106:
+    tag: div
+    children[2]: n104,n105
+    width: 350px
+    height: 53.7969px
+    styleId: style_13
+  n107:
+    tag: div
+    text: 数据结构
+    width: 72px
+    height: 32.5px
+    styleId: style_14
+  n108:
+    tag: div
+    children[2]: n106,n107
+    width: 715.344px
+    height: 53.7969px
+    styleId: style_15
+  n109:
+    tag: h3
+    text: 表 1：用户明细表
+    width: 312.672px
+    height: 22.5px
+    styleId: style_33
+  n110:
+    tag: strong
+    text: bi_ods.ods_user_adjust_log_rt
+    styleId: style_19
+  n111:
+    tag: p
+    children[1]: n110
+    width: 312.672px
+    height: 24.5px
+    styleId: style_17
+  n112:
+    tag: li
+    text: 提供用户广告行为明细、广告单元、展示次数、安装信息
+    width: 294.672px
+    height: 49px
+    styleId: style_37
+  n113:
+    tag: strong
+    text: ad_network_name_fill
+    styleId: style_19
+  n114:
+    tag: li
+    children[1]: n113
+    text: 承接新增统一平台字段
+    _innerHTML: 承接新增统一平台字段 <strong>ad_network_name_fill</strong>
+    width: 294.672px
+    height: 24.5px
+    styleId: style_37
+  n115:
+    tag: ul
+    children[2]: n112,n114
+    width: 312.672px
+    height: 73.5px
+    styleId: style_38
+  n116:
+    tag: span
+    text: ad_id
+    height: 34.5px
+    width: 57.1641px
+    styleId: style_39
+  n117:
+    tag: span
+    text: app_code
+    height: 34.5px
+    width: 83.8828px
+    styleId: style_39
+  n118:
+    tag: span
+    text: country_code
+    height: 34.5px
+    width: 107.414px
+    styleId: style_39
+  n119:
+    tag: span
+    text: installed_at
+    height: 34.5px
+    width: 94.5391px
+    styleId: style_39
+  n120:
+    tag: span
+    text: ad_revenue_unit
+    height: 34.5px
+    width: 124.336px
+    styleId: style_39
+  n121:
+    tag: span
+    text: ad_impressions_count
+    height: 34.5px
+    width: 161.711px
+    styleId: style_39
+  n122:
+    tag: div
+    children[6]: n116,n117,n118,n119,n120,n121
+    width: 312.672px
+    height: 123.5px
+    styleId: style_40
+  n123:
+    tag: article
+    children[4]: n109,n111,n115,n122
+    width: 350.672px
+    height: 304px
+    styleId: style_18
+  n124:
+    tag: h3
+    text: 表 2：平台聚合收入表
+    width: 312.672px
+    height: 22.5px
+    styleId: style_33
+  n125:
+    tag: strong
+    text: bi_dwd.dwd_iaa_revenue_multiagg_hi
+    styleId: style_19
+  n126:
+    tag: p
+    children[1]: n125
+    width: 312.672px
+    height: 24.5px
+    styleId: style_17
+  n127:
+    tag: li
+    text: 提供广告单元粒度真实广告收入总账、展示量、可信平台名称
+    width: 294.672px
+    height: 49px
+    styleId: style_37
+  n128:
+    tag: li
+    text: 是广告收入真源，负责提供 bucket 收入与平台字段
+    width: 294.672px
+    height: 49px
+    styleId: style_37
+  n129:
+    tag: ul
+    children[2]: n127,n128
+    width: 312.672px
+    height: 98px
+    styleId: style_38
+  n130:
+    tag: span
+    text: dt
+    height: 34.5px
+    width: 36.5391px
+    styleId: style_39
+  n131:
+    tag: span
+    text: ad_unit
+    height: 34.5px
+    width: 69.1641px
+    styleId: style_39
+  n132:
+    tag: span
+    text: ad_network_name
+    height: 34.5px
+    width: 135.703px
+    styleId: style_39
+  n133:
+    tag: span
+    text: ad_revenue
+    height: 34.5px
+    width: 94.4375px
+    styleId: style_39
+  n134:
+    tag: span
+    text: impressions
+    height: 34.5px
+    width: 98.5312px
+    styleId: style_39
+  n135:
+    tag: span
+    text: ad_type
+    height: 34.5px
+    width: 72.5078px
+    styleId: style_39
+  n136:
+    tag: div
+    children[6]: n130,n131,n132,n133,n134,n135
+    width: 312.672px
+    height: 79px
+    styleId: style_40
+  n137:
+    tag: article
+    children[4]: n124,n126,n129,n136
+    width: 350.672px
+    height: 304px
+    styleId: style_18
+  n138:
+    tag: div
+    children[2]: n123,n137
+    width: 715.344px
+    height: 304px
+    styleId: style_41
+  n139:
+    tag: h3
+    text: 核心输出字段
+    width: 677.344px
+    height: 22.5px
+    styleId: style_33
+  n140:
+    tag: strong
+    text: user_iaa_value_d7
+    styleId: style_19
+  n141:
+    tag: p
+    children[1]: n140
+    text: 建议至少落以下字段，并优先支撑高价值用户计算使用 。
+    _innerHTML: 建议至少落以下字段，并优先支撑高价值用户计算使用 <strong>user_iaa_value_d7</strong>。
+    width: 677.344px
+    height: 24.5px
+    styleId: style_17
+  n142:
+    tag: span
+    text: ad_id
+    height: 34.5px
+    width: 57.1641px
+    styleId: style_39
+  n143:
+    tag: span
+    text: dt
+    height: 34.5px
+    width: 36.5391px
+    styleId: style_39
+  n144:
+    tag: span
+    text: app_code
+    height: 34.5px
+    width: 83.8828px
+    styleId: style_39
+  n145:
+    tag: span
+    text: country_code
+    height: 34.5px
+    width: 107.414px
+    styleId: style_39
+  n146:
+    tag: span
+    text: ad_revenue_unit
+    height: 34.5px
+    width: 124.336px
+    styleId: style_39
+  n147:
+    tag: span
+    text: ad_network_name_fill
+    height: 34.5px
+    width: 156.875px
+    styleId: style_39
+  n148:
+    tag: span
+    text: user_impressions
+    height: 34.5px
+    width: 131.656px
+    styleId: style_39
+  n149:
+    tag: span
+    text: bucket_impressions
+    height: 34.5px
+    width: 146.984px
+    styleId: style_39
+  n150:
+    tag: span
+    text: bucket_revenue
+    height: 34.5px
+    width: 121.125px
+    styleId: style_39
+  n151:
+    tag: span
+    text: user_iaa_value
+    height: 34.5px
+    width: 114.328px
+    styleId: style_39
+  n152:
+    tag: span
+    text: user_iaa_value_d0
+    height: 34.5px
+    width: 136.453px
+    styleId: style_39
+  n153:
+    tag: span
+    text: user_iaa_value_d1
+    height: 34.5px
+    width: 133.984px
+    styleId: style_39
+  n154:
+    tag: span
+    text: user_iaa_value_d3
+    height: 34.5px
+    width: 136.453px
+    styleId: style_39
+  n155:
+    tag: span
+    text: user_iaa_value_d7
+    height: 34.5px
+    width: 135.844px
+    styleId: style_39
+  n156:
+    tag: div
+    children[14]: n142,n143,n144,n145,n146,n147,n148,n149,n150,n151,n152,n153,n154,n155
+    width: 677.344px
+    height: 123.5px
+    styleId: style_40
+  n157:
+    tag: article
+    children[3]: n139,n141,n156
+    width: 715.344px
+    height: 230.5px
+    styleId: style_18
+  n158:
+    tag: div
+    children[1]: n157
+    width: 715.344px
+    height: 230.5px
+    styleId: style_42
+  n159:
+    tag: section
+    children[3]: n108,n138,n158
+    width: 769.344px
+    height: 674.297px
+    styleId: style_26
+  n160:
+    tag: div
+    children[4]: n46,n78,n103,n159
+    width: 769.344px
+    height: 2568.16px
+    styleId: style_43
+  n161:
+    tag: h2
+    text: 需求更新记录
+    width: 430.656px
+    height: 24px
+    styleId: style_11
+  n162:
+    tag: p
+    text: 将这次方案调整的方向和边界条件明确下来，避免后续评审时口径漂移。
+    width: 430.656px
+    height: 47.5938px
+    styleId: style_12
+  n163:
+    tag: div
+    children[2]: n161,n162
+    width: 430.656px
+    height: 77.5938px
+    styleId: style_13
+  n164:
+    tag: div
+    text: 版本演进
+    width: 72px
+    height: 32.5px
+    styleId: style_14
+  n165:
+    tag: div
+    children[2]: n163,n164
+    width: 514.656px
+    height: 77.5938px
+    styleId: style_15
+  n166:
+    tag: h3
+    text: 2026-04-03 · 刘巧
+    width: 476.656px
+    height: 22.5px
+    styleId: style_33
+  n167:
+    tag: p
+    text: 关联关系由“用户侧原始渠道直接参与摊分”调整为“先通过广告单元关联平台聚合收入，再回填平台名称，最后按统一渠道做用户收入摊分”。
+    width: 476.656px
+    height: 49px
+    styleId: style_17
+  n168:
+    tag: article
+    children[2]: n166,n167
+    width: 496.656px
+    height: 79.5px
+    styleId: style_44
+  n169:
+    tag: h3
+    text: 2026-04-02 · 刘巧
+    width: 476.656px
+    height: 22.5px
+    styleId: style_33
+  n170:
+    tag: p
+    text: 明确当前阶段只聚焦“用户收入数据摊分规则设计”，暂不展开最终报表形态与完整开发实现细节。
+    width: 476.656px
+    height: 49px
+    styleId: style_17
+  n171:
+    tag: article
+    children[2]: n169,n170
+    width: 496.656px
+    height: 79.5px
+    styleId: style_44
+  n172:
+    tag: div
+    children[2]: n168,n171
+    width: 514.656px
+    height: 173px
+    styleId: style_45
+  n173:
+    tag: section
+    children[2]: n165,n172
+    width: 568.656px
+    height: 368.008px
+    styleId: style_26
+  n174:
+    tag: h2
+    text: 设计原则
+    width: 402.352px
+    height: 24px
+    styleId: style_11
+  n175:
+    tag: p
+    text: 这是本次方案的判断边界，保证 MVP 可落地、可解释、可复盘。
+    width: 402.352px
+    height: 23.7969px
+    styleId: style_12
+  n176:
+    tag: div
+    children[2]: n174,n175
+    width: 402.352px
+    height: 53.7969px
+    styleId: style_13
+  n177:
+    tag: div
+    text: 原则约束
+    width: 72px
+    height: 32.5px
+    styleId: style_14
+  n178:
+    tag: div
+    children[2]: n176,n177
+    width: 514.656px
+    height: 53.7969px
+    styleId: style_15
+  n179:
+    tag: strong
+    text: 先统一平台名称，再做收入摊分
+    height: 21px
+    width: 212.328px
+    styleId: style_46
+  n180:
+    tag: p
+    text: 先解决口径统一，再解决分配计算，否则后续渠道归因会持续失真。
+    width: 212.328px
+    height: 67.5px
+    styleId: style_47
+  n181:
+    tag: article
+    children[2]: n179,n180
+    width: 250.328px
+    styleId: style_48
+  n182:
+    tag: strong
+    text: 平台侧总账是真源
+    height: 21px
+    width: 212.328px
+    styleId: style_46
+  n183:
+    tag: p
+    text: 平台聚合收入表负责收入绝对值，用户侧明细只承担分配依据角色。
+    width: 212.328px
+    height: 67.5px
+    styleId: style_47
+  n184:
+    tag: article
+    children[2]: n182,n183
+    width: 250.328px
+    styleId: style_48
+  n185:
+    tag: strong
+    text: 优先稳定，不追求复杂算法
+    height: 21px
+    width: 212.328px
+    styleId: style_46
+  n186:
+    tag: p
+    text: 规则越复杂，解释成本和维护成本越高，MVP 阶段应先保证稳定产出。
+    width: 212.328px
+    height: 67.5px
+    styleId: style_47
+  n187:
+    tag: article
+    children[2]: n185,n186
+    width: 250.328px
+    styleId: style_48
+  n188:
+    tag: strong
+    text: 展示次数占比是 MVP 首选
+    height: 21px
+    width: 212.328px
+    styleId: style_46
+  n189:
+    tag: p
+    text: 相较复杂权重，展示次数更容易解释、验证，也更便于做总账对齐。
+    width: 212.328px
+    height: 67.5px
+    styleId: style_47
+  n190:
+    tag: article
+    children[2]: n188,n189
+    width: 250.328px
+    styleId: style_48
+  n191:
+    tag: div
+    children[4]: n181,n184,n187,n190
+    width: 514.656px
+    height: 331px
+    styleId: style_49
+  n192:
+    tag: section
+    children[2]: n178,n191
+    width: 568.656px
+    height: 502.211px
+    styleId: style_26
+  n193:
+    tag: h2
+    text: 轻量级预警规则 L
+    width: 430.656px
+    height: 24px
+    styleId: style_11
+  n194:
+    tag: p
+    text: 当前不是异常预警项目，但必须提前把最低限度的数据质量校验定义好。
+    width: 430.656px
+    height: 47.5938px
+    styleId: style_12
+  n195:
+    tag: div
+    children[2]: n193,n194
+    width: 430.656px
+    height: 77.5938px
+    styleId: style_13
+  n196:
+    tag: div
+    text: 基础校验
+    width: 72px
+    height: 32.5px
+    styleId: style_14
+  n197:
+    tag: div
+    children[2]: n195,n196
+    width: 514.656px
+    height: 77.5938px
+    styleId: style_15
+  n198:
+    tag: strong
+    text: L1 广告单元匹配完整率
+    styleId: style_19
+  n199:
+    tag: li
+    children[1]: n198
+    text: ：监控 ad_revenue_unit 是否能稳定匹配到 ad_unit。
+    _innerHTML: <strong>L1 广告单元匹配完整率</strong>：监控 ad_revenue_unit 是否能稳定匹配到 ad_unit。
+    width: 496.656px
+    height: 24.5px
+    styleId: style_37
+  n200:
+    tag: strong
+    text: L2 平台名称回填完整率
+    styleId: style_19
+  n201:
+    tag: li
+    children[1]: n200
+    text: ：监控 ad_network_name_fill 是否能够稳定回填非空值。
+    _innerHTML: <strong>L2 平台名称回填完整率</strong>：监控 ad_network_name_fill 是否能够稳定回填非空值。
+    width: 496.656px
+    height: 49px
+    styleId: style_37
+  n202:
+    tag: strong
+    text: L3 摊分总账对齐校验
+    styleId: style_19
+  n203:
+    tag: li
+    children[1]: n202
+    text: ：监控用户侧摊分收入汇总与平台真实广告收入的差异率。
+    _innerHTML: <strong>L3 摊分总账对齐校验</strong>：监控用户侧摊分收入汇总与平台真实广告收入的差异率。
+    width: 496.656px
+    height: 49px
+    styleId: style_37
+  n204:
+    tag: ul
+    children[3]: n199,n201,n203
+    width: 514.656px
+    height: 122.5px
+    styleId: style_38
+  n205:
+    tag: span
+    text: L1 匹配成功率
+    height: 20px
+    width: 91.2109px
+    styleId: style_50
+  n206:
+    tag: span
+    text: 需重点关注格式、空值、时间范围
+    height: 20px
+    width: 210px
+    styleId: style_50
+  n207:
+    tag: div
+    children[2]: n205,n206
+    width: 484.656px
+    height: 20px
+    styleId: style_51
+  n208:
+    tag: i
+    height: 10px
+    width: 378.031px
+    styleId: style_52
+  n209:
+    tag: div
+    children[1]: n208
+    width: 484.656px
+    height: 10px
+    styleId: style_53
+  n210:
+    tag: div
+    children[2]: n207,n209
+    width: 514.656px
+    height: 72px
+    styleId: style_54
+  n211:
+    tag: span
+    text: L2 回填完整率
+    height: 20px
+    width: 91.2109px
+    styleId: style_50
+  n212:
+    tag: span
+    text: 需排查 ad_network_name 缺失与 join 过严
+    height: 20px
+    width: 264.898px
+    styleId: style_50
+  n213:
+    tag: div
+    children[2]: n211,n212
+    width: 484.656px
+    height: 20px
+    styleId: style_51
+  n214:
+    tag: i
+    height: 10px
+    width: 416.797px
+    styleId: style_52
+  n215:
+    tag: div
+    children[1]: n214
+    width: 484.656px
+    height: 10px
+    styleId: style_53
+  n216:
+    tag: div
+    children[2]: n213,n215
+    width: 514.656px
+    height: 72px
+    styleId: style_54
+  n217:
+    tag: span
+    text: L3 总账对齐率
+    height: 20px
+    width: 91.2109px
+    styleId: style_50
+  n218:
+    tag: span
+    text: 需定位展示量异常、重复记录、bucket 粒度问题
+    height: 20px
+    width: 298.273px
+    styleId: style_50
+  n219:
+    tag: div
+    children[2]: n217,n218
+    width: 484.656px
+    height: 20px
+    styleId: style_51
+  n220:
+    tag: i
+    height: 10px
+    width: 348.945px
+    styleId: style_52
+  n221:
+    tag: div
+    children[1]: n220
+    width: 484.656px
+    height: 10px
+    styleId: style_53
+  n222:
+    tag: div
+    children[2]: n219,n221
+    width: 514.656px
+    height: 72px
+    styleId: style_54
+  n223:
+    tag: div
+    children[3]: n210,n216,n222
+    width: 514.656px
+    height: 240px
+    styleId: style_55
+  n224:
+    tag: section
+    children[3]: n197,n204,n223
+    width: 568.656px
+    height: 575.508px
+    styleId: style_56
+  n225:
+    tag: h2
+    text: 重要验收场景
+    width: 392px
+    height: 24px
+    styleId: style_11
+  n226:
+    tag: p
+    text: 直接对应文档里的五个验收场景，适合作为评审会的验收清单。
+    width: 392px
+    height: 23.7969px
+    styleId: style_12
+  n227:
+    tag: div
+    children[2]: n225,n226
+    width: 392px
+    height: 53.7969px
+    styleId: style_13
+  n228:
+    tag: div
+    text: 验收标准
+    width: 72px
+    height: 32.5px
+    styleId: style_14
+  n229:
+    tag: div
+    children[2]: n227,n228
+    width: 514.656px
+    height: 53.7969px
+    styleId: style_15
+  n230:
+    tag: div
+    text: 场景 1
+    width: 52.9219px
+    height: 28.5px
+    styleId: style_57
+  n231:
+    tag: h3
+    text: 广告单元稳定关联
+    width: 212.328px
+    height: 22.5px
+    styleId: style_33
+  n232:
+    tag: p
+    text: 需要输出匹配成功率，并对匹配失败数据单独沉淀统计口径。
+    width: 212.328px
+    height: 49px
+    styleId: style_17
+  n233:
+    tag: article
+    children[3]: n230,n231,n232
+    width: 250.328px
+    height: 180.5px
+    styleId: style_18
+  n234:
+    tag: div
+    text: 场景 2
+    width: 55.2031px
+    height: 28.5px
+    styleId: style_57
+  n235:
+    tag: h3
+    text: 平台名称可作为统一渠道
+    width: 212.328px
+    height: 22.5px
+    styleId: style_33
+  n236:
+    tag: p
+    text: ad_network_name_fill 必须可稳定产出，并作为后续摊分统一主口径。
+    width: 212.328px
+    height: 73.5px
+    styleId: style_17
+  n237:
+    tag: article
+    children[3]: n234,n235,n236
+    width: 250.328px
+    height: 180.5px
+    styleId: style_18
+  n238:
+    tag: div
+    text: 场景 3
+    width: 55.2031px
+    height: 28.5px
+    styleId: style_57
+  n239:
+    tag: h3
+    text: 摊分结果与平台总账对齐
+    width: 212.328px
+    height: 22.5px
+    styleId: style_33
+  n240:
+    tag: p
+    text: 同 bucket 下需做到收入一致或差异可解释，异常时能迅速定位原因。
+    width: 212.328px
+    height: 73.5px
+    styleId: style_17
+  n241:
+    tag: article
+    children[3]: n238,n239,n240
+    width: 250.328px
+    height: 180.5px
+    styleId: style_18
+  n242:
+    tag: div
+    text: 场景 4
+    width: 55.2031px
+    height: 28.5px
+    styleId: style_57
+  n243:
+    tag: h3
+    text: 支撑用户价值识别
+    width: 212.328px
+    height: 22.5px
+    styleId: style_33
+  n244:
+    tag: p
+    text: 至少稳定产出 user_iaa_value_d7，并可继续拼接 IAP 形成用户总价值体系。
+    width: 212.328px
+    height: 73.5px
+    styleId: style_17
+  n245:
+    tag: article
+    children[3]: n242,n243,n244
+    width: 250.328px
+    height: 180.5px
+    styleId: style_18
+  n246:
+    tag: div
+    text: 场景 5
+    width: 55.2031px
+    height: 28.5px
+    styleId: style_57
+  n247:
+    tag: h3
+    text: 支撑投放反哺
+    width: 212.328px
+    height: 22.5px
+    styleId: style_33
+  n248:
+    tag: p
+    text: 结果可回挂安装来源，并继续聚合到国家、渠道、campaign 形成评分底表。
+    width: 212.328px
+    height: 73.5px
+    styleId: style_17
+  n249:
+    tag: article
+    children[3]: n246,n247,n248
+    width: 250.328px
+    height: 180.5px
+    styleId: style_18
+  n250:
+    tag: div
+    children[5]: n233,n237,n241,n245,n249
+    width: 514.656px
+    height: 569.5px
+    styleId: style_58
+  n251:
+    tag: section
+    children[2]: n229,n250
+    width: 568.656px
+    height: 740.711px
+    styleId: style_26
+  n252:
+    tag: h2
+    text: 备注与后续方向
+    width: 364px
+    height: 24px
+    styleId: style_11
+  n253:
+    tag: p
+    text: 把当前边界和下一阶段演进方向拆开，避免版本目标膨胀。
+    width: 364px
+    height: 23.7969px
+    styleId: style_12
+  n254:
+    tag: div
+    children[2]: n252,n253
+    width: 364px
+    height: 53.7969px
+    styleId: style_13
+  n255:
+    tag: div
+    text: 范围管理
+    width: 72px
+    height: 32.5px
+    styleId: style_14
+  n256:
+    tag: div
+    children[2]: n254,n255
+    width: 514.656px
+    height: 53.7969px
+    styleId: style_15
+  n257:
+    tag: li
+    text: 当前只聚焦“用户收入数据摊分规则设计”，不展开完整 SQL 实现。
+    width: 496.656px
+    height: 24.5px
+    styleId: style_37
+  n258:
+    tag: li
+    text: 当前优先解决“广告变现平台名称统一”和“用户广告收入稳定摊分”。
+    width: 496.656px
+    height: 24.5px
+    styleId: style_37
+  n259:
+    tag: li
+    text: MVP 先用展示次数占比跑通，暂不引入复杂权重模型。
+    width: 496.656px
+    height: 24.5px
+    styleId: style_37
+  n260:
+    tag: li
+    text: V2 可继续考虑 revenue_usd 权重、ad_type 细 bucket、异常流量识别。
+    width: 496.656px
+    height: 24.5px
+    styleId: style_37
+  n261:
+    tag: li
+    text: 上线后优先验证广告单元匹配率、平台名称回填率、用户收入总账对齐率。
+    width: 496.656px
+    height: 24.5px
+    styleId: style_37
+  n262:
+    tag: ol
+    children[5]: n257,n258,n259,n260,n261
+    width: 514.656px
+    height: 122.5px
+    styleId: style_38
+  n263:
+    tag: section
+    children[2]: n256,n262
+    width: 568.656px
+    height: 293.719px
+    styleId: style_26
+  n264:
+    tag: div
+    children[5]: n173,n192,n224,n251,n263
+    width: 568.656px
+    height: 2568.16px
+    styleId: style_59
+  n265:
+    tag: section
+    children[2]: n160,n264
+    width: 1360px
+    height: 2568.16px
+    styleId: style_60
+  n266:
+    tag: footer
+    text: 页面说明：本页为静态可视化表达稿，适合方案评审、业务汇报与需求对齐。若后续需要，我可以继续把它改成带图表、筛选器、打印导出或多页面汇报版。
+    width: 1360px
+    height: 59.3984px
+    styleId: style_61
+  n267:
+    tag: main
+    children[3]: n19,n265,n266
+    width: 1360px
+    height: 3140.45px
+    styleId: style_62
+  n268:
+    tag: body
+    children[1]: n267
+    width: 1440px
+    styleId: style_63
+  n269:
+    tag: root
+    children[1]: n268
+root: n269

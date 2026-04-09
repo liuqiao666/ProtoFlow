@@ -1,0 +1,1005 @@
+styles:
+  style_1:
+    tw: inline-flex static items-center gap-2 gap-y-2 gap-x-2 font-bold uppercase border-0 visible m-0 pt-2 pr-3.5 pb-2 pl-3.5 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      padding: 8px 14px
+      paddingInlineStart: 14px
+      paddingInlineEnd: 14px
+      paddingBlockStart: 8px
+      paddingBlockEnd: 8px
+      color: "rgb(31, 106, 82)"
+      fontSize: 13px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      letterSpacing: 1.04px
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 106, 82)"
+      borderColor: "rgb(31, 106, 82)"
+      borderRadius: 999px
+      background: "rgba(31, 106, 82, 0.1) none repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundColor: "rgba(31, 106, 82, 0.1)"
+  style_2:
+    tw: inline static font-bold border-0 visible m-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(31, 42, 31)"
+      fontSize: 57.6px
+      fontFamily: "STSong, \"Songti SC\", \"Noto Serif SC\", serif"
+      lineHeight: 61.056px
+      letterSpacing: "-2.304px"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_3:
+    tw: block static font-bold border-0 visible mt-5 mr-0 mb-3 ml-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      margin: 20px 0px 12px
+      marginBlockStart: 20px
+      marginBlockEnd: 12px
+      color: "rgb(31, 42, 31)"
+      fontSize: 57.6px
+      fontFamily: "STSong, \"Songti SC\", \"Noto Serif SC\", serif"
+      lineHeight: 61.056px
+      letterSpacing: "-2.304px"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_4:
+    tw: block static max-w-3xl font-normal leading-7 border-0 visible m-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(95, 102, 94)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(95, 102, 94)"
+      borderColor: "rgb(95, 102, 94)"
+  style_5:
+    tw: block static font-normal uppercase border-0 visible m-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(95, 102, 94)"
+      fontSize: 12px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      letterSpacing: 0.96px
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(95, 102, 94)"
+      borderColor: "rgb(95, 102, 94)"
+  style_6:
+    tw: block static font-bold leading-relaxed border-0 visible mt-2.5 mr-0 mb-0 ml-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      margin: 10px 0px 0px
+      marginBlockStart: 10px
+      color: "rgb(31, 42, 31)"
+      fontSize: 18px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_7:
+    tw: block static font-normal border visible m-0 pt-4 pr-5 pb-4 pl-5 overflow-visible
+    custom:
+      padding: 18px 20px
+      paddingInlineStart: 20px
+      paddingInlineEnd: 20px
+      paddingBlockStart: 18px
+      paddingBlockEnd: 18px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "1px solid rgba(57, 71, 59, 0.14)"
+      borderStyle: solid
+      borderColor: "rgba(57, 71, 59, 0.14)"
+      borderRadius: 20px
+      background: "rgba(255, 250, 242, 0.84) none repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundColor: "rgba(255, 250, 242, 0.84)"
+      boxShadow: "rgba(61, 44, 16, 0.06) 0px 12px 32px 0px"
+  style_8:
+    tw: inline static font-bold leading-relaxed border-0 visible m-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(31, 42, 31)"
+      fontSize: 18px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_9:
+    tw: grid static gap-3.5 gap-y-3.5 gap-x-3.5 font-normal border-0 visible mt-7 mr-0 mb-0 ml-0 p-0 overflow-visible
+    custom:
+      gridTemplateColumns: 310px 310px 310px 310px
+      gridTemplateRows: 116.688px
+      minWidth: 0px
+      minHeight: 0px
+      margin: 28px 0px 0px
+      marginBlockStart: 28px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_10:
+    tw: block relative font-normal border visible m-0 p-9 overflow-hidden
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      paddingInlineStart: 38px
+      paddingInlineEnd: 38px
+      paddingBlockStart: 38px
+      paddingBlockEnd: 38px
+      top: 0px
+      right: 0px
+      bottom: 0px
+      left: 0px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "1px solid rgba(255, 255, 255, 0.6)"
+      borderStyle: solid
+      borderColor: "rgba(255, 255, 255, 0.6)"
+      borderRadius: 36px
+      background: "linear-gradient(135deg, rgba(255, 250, 242, 0.96), rgba(248, 240, 225, 0.92)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) linear-gradient(135deg, rgba(31, 106, 82, 0.05), rgba(0, 0, 0, 0) 40%) repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundImage: "linear-gradient(135deg, rgba(255, 250, 242, 0.96), rgba(248, 240, 225, 0.92)), linear-gradient(135deg, rgba(31, 106, 82, 0.05), rgba(0, 0, 0, 0) 40%)"
+      backgroundSize: "auto, auto"
+      backgroundPosition: "0% 0%, 0% 0%"
+      backgroundRepeat: "repeat, repeat"
+      boxShadow: "rgba(54, 44, 25, 0.12) 0px 20px 50px 0px"
+  style_11:
+    tw: block static font-bold border-0 visible m-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(31, 42, 31)"
+      fontSize: 24px
+      fontFamily: "STSong, \"Songti SC\", \"Noto Serif SC\", serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_12:
+    tw: block static font-normal leading-normal border-0 visible mt-1.5 mr-0 mb-0 ml-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      margin: 6px 0px 0px
+      marginBlockStart: 6px
+      color: "rgb(95, 102, 94)"
+      fontSize: 14px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(95, 102, 94)"
+      borderColor: "rgb(95, 102, 94)"
+  style_13:
+    tw: block static font-normal border-0 visible m-0 p-0 overflow-visible
+    custom:
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_14:
+    tw: block static shrink-0 font-bold border-0 visible m-0 pt-2 pr-3 pb-2 pl-3 overflow-visible
+    custom:
+      padding: 8px 12px
+      paddingInlineStart: 12px
+      paddingInlineEnd: 12px
+      paddingBlockStart: 8px
+      paddingBlockEnd: 8px
+      color: "rgb(184, 109, 46)"
+      fontSize: 12px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(184, 109, 46)"
+      borderColor: "rgb(184, 109, 46)"
+      borderRadius: 999px
+      background: "rgba(184, 109, 46, 0.12) none repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundColor: "rgba(184, 109, 46, 0.12)"
+  style_15:
+    tw: flex static justify-between items-start gap-3 gap-y-3 gap-x-3 font-normal border-0 visible mt-0 mr-0 mb-4 ml-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      margin: 0px 0px 18px
+      marginBlockEnd: 18px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_16:
+    tw: block static font-bold border-0 visible mt-0 mr-0 mb-2.5 ml-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      margin: 0px 0px 10px
+      marginBlockEnd: 10px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_17:
+    tw: block static font-normal leading-normal border-0 visible m-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(95, 102, 94)"
+      fontSize: 14px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(95, 102, 94)"
+      borderColor: "rgb(95, 102, 94)"
+  style_18:
+    tw: block static font-normal border visible m-0 p-4 overflow-visible
+    custom:
+      paddingInlineStart: 18px
+      paddingInlineEnd: 18px
+      paddingBlockStart: 18px
+      paddingBlockEnd: 18px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "1px solid rgba(57, 71, 59, 0.08)"
+      borderStyle: solid
+      borderColor: "rgba(57, 71, 59, 0.08)"
+      borderRadius: 14px
+      background: "rgb(255, 250, 242) none repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundColor: "rgb(255, 250, 242)"
+  style_19:
+    tw: inline static font-bold leading-normal border-0 visible m-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(95, 102, 94)"
+      fontSize: 14px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(95, 102, 94)"
+      borderColor: "rgb(95, 102, 94)"
+  style_20:
+    tw: grid static gap-3.5 gap-y-3.5 gap-x-3.5 font-normal border-0 visible m-0 p-0 overflow-visible
+    custom:
+      gridTemplateColumns: 350.672px 350.672px
+      gridTemplateRows: 144px 144px
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_21:
+    tw: flex static justify-center items-center font-bold border-0 visible m-0 pt-2.5 pr-3 pb-2.5 pl-3 overflow-visible
+    custom:
+      padding: 10px 12px
+      paddingInlineStart: 12px
+      paddingInlineEnd: 12px
+      paddingBlockStart: 10px
+      paddingBlockEnd: 10px
+      color: "rgb(253, 250, 242)"
+      fontSize: 13px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(253, 250, 242)"
+      borderColor: "rgb(253, 250, 242)"
+      borderRadius: 12px
+      background: "rgb(31, 106, 82) none repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundColor: "rgb(31, 106, 82)"
+  style_22:
+    tw: block static font-normal border-0 visible mt-4 mr-0 mb-4 ml-0 p-0 overflow-visible
+    custom:
+      margin: 16px 0px
+      marginBlockStart: 16px
+      marginBlockEnd: 16px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_23:
+    tw: grid static gap-3.5 gap-y-3.5 gap-x-3.5 font-normal border visible m-0 p-4 overflow-visible
+    custom:
+      gridTemplateColumns: 110px 557.344px
+      gridTemplateRows: 54.5px
+      paddingInlineStart: 16px
+      paddingInlineEnd: 16px
+      paddingBlockStart: 16px
+      paddingBlockEnd: 16px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "1px solid rgba(31, 106, 82, 0.12)"
+      borderStyle: solid
+      borderColor: "rgba(31, 106, 82, 0.12)"
+      borderRadius: 14px
+      background: "rgba(0, 0, 0, 0) linear-gradient(135deg, rgba(31, 106, 82, 0.08), rgba(255, 250, 242, 0.72)) repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundImage: "linear-gradient(135deg, rgba(31, 106, 82, 0.08), rgba(255, 250, 242, 0.72))"
+  style_24:
+    tw: grid static gap-3.5 gap-y-3.5 gap-x-3.5 font-normal border visible m-0 p-4 overflow-visible
+    custom:
+      gridTemplateColumns: 110px 557.344px
+      gridTemplateRows: 77px
+      paddingInlineStart: 16px
+      paddingInlineEnd: 16px
+      paddingBlockStart: 16px
+      paddingBlockEnd: 16px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "1px solid rgba(31, 106, 82, 0.12)"
+      borderStyle: solid
+      borderColor: "rgba(31, 106, 82, 0.12)"
+      borderRadius: 14px
+      background: "rgba(0, 0, 0, 0) linear-gradient(135deg, rgba(31, 106, 82, 0.08), rgba(255, 250, 242, 0.72)) repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundImage: "linear-gradient(135deg, rgba(31, 106, 82, 0.08), rgba(255, 250, 242, 0.72))"
+  style_25:
+    tw: grid static gap-3 gap-y-3 gap-x-3 font-normal border-0 visible mt-4 mr-0 mb-0 ml-0 p-0 overflow-visible
+    custom:
+      gridTemplateColumns: 715.344px
+      gridTemplateRows: 88.5px 111px
+      minWidth: 0px
+      minHeight: 0px
+      margin: 18px 0px 0px
+      marginBlockStart: 18px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_26:
+    tw: block static font-normal border visible m-0 p-6 overflow-visible
+    custom:
+      paddingInlineStart: 26px
+      paddingInlineEnd: 26px
+      paddingBlockStart: 26px
+      paddingBlockEnd: 26px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "1px solid rgba(57, 71, 59, 0.14)"
+      borderStyle: solid
+      borderColor: "rgba(57, 71, 59, 0.14)"
+      borderRadius: 20px
+      background: "rgba(255, 250, 242, 0.84) none repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundColor: "rgba(255, 250, 242, 0.84)"
+      boxShadow: "rgba(61, 44, 16, 0.06) 0px 12px 32px 0px"
+  style_27:
+    tw: inline-flex static justify-center items-center font-extrabold border-0 visible m-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(31, 106, 82)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 106, 82)"
+      borderColor: "rgb(31, 106, 82)"
+      borderRadius: 50%
+      background: "rgba(31, 106, 82, 0.12) none repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundColor: "rgba(31, 106, 82, 0.12)"
+  style_28:
+    tw: block static font-bold border-0 visible mt-3.5 mr-0 mb-2 ml-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      margin: 14px 0px 8px
+      marginBlockStart: 14px
+      marginBlockEnd: 8px
+      color: "rgb(31, 42, 31)"
+      fontSize: 17px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_29:
+    tw: inline static font-normal leading-normal border-0 visible m-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(95, 102, 94)"
+      fontSize: 14px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(95, 102, 94)"
+      borderColor: "rgb(95, 102, 94)"
+  style_30:
+    tw: block relative font-normal border visible m-0 p-4 overflow-visible
+    custom:
+      minHeight: 154px
+      paddingInlineStart: 18px
+      paddingInlineEnd: 18px
+      paddingBlockStart: 18px
+      paddingBlockEnd: 18px
+      top: 0px
+      right: 0px
+      bottom: 0px
+      left: 0px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "1px solid rgba(57, 71, 59, 0.1)"
+      borderStyle: solid
+      borderColor: "rgba(57, 71, 59, 0.1)"
+      borderRadius: 18px
+      background: "rgba(0, 0, 0, 0) linear-gradient(rgba(255, 250, 242, 0.98), rgba(241, 233, 220, 0.88)) repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundImage: "linear-gradient(rgba(255, 250, 242, 0.98), rgba(241, 233, 220, 0.88))"
+  style_31:
+    tw: grid static gap-3 gap-y-3 gap-x-3 font-normal border-0 visible mt-2.5 mr-0 mb-0 ml-0 pt-0 pr-0 pb-2 pl-0
+    custom:
+      gridTemplateColumns: 140px 140px 140px 140px 140px 140px
+      gridTemplateRows: 308.578px
+      minWidth: 0px
+      minHeight: 0px
+      margin: 10px 0px 0px
+      padding: 0px 0px 8px
+      marginBlockStart: 10px
+      paddingBlockEnd: 8px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_32:
+    tw: block static font-normal border visible m-0 p-6 overflow-hidden
+    custom:
+      paddingInlineStart: 26px
+      paddingInlineEnd: 26px
+      paddingBlockStart: 26px
+      paddingBlockEnd: 26px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "1px solid rgba(57, 71, 59, 0.14)"
+      borderStyle: solid
+      borderColor: "rgba(57, 71, 59, 0.14)"
+      borderRadius: 20px
+      background: "rgba(255, 250, 242, 0.84) none repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundColor: "rgba(255, 250, 242, 0.84)"
+      boxShadow: "rgba(61, 44, 16, 0.06) 0px 12px 32px 0px"
+  style_33:
+    tw: block static font-bold border-0 visible mt-0 mr-0 mb-2 ml-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      margin: 0px 0px 8px
+      marginBlockEnd: 8px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_34:
+    tw: inline static font-bold leading-7 border-0 visible m-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(31, 106, 82)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 106, 82)"
+      borderColor: "rgb(31, 106, 82)"
+  style_35:
+    tw: block static font-bold leading-7 border-0 visible mt-3 mr-0 mb-0 ml-0 pt-3 pr-3.5 pb-3 pl-3.5 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      margin: 12px 0px 0px
+      padding: 12px 14px
+      marginBlockStart: 12px
+      paddingInlineStart: 14px
+      paddingInlineEnd: 14px
+      paddingBlockStart: 12px
+      paddingBlockEnd: 12px
+      color: "rgb(31, 106, 82)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 106, 82)"
+      borderColor: "rgb(31, 106, 82)"
+      borderRadius: 12px
+      background: "rgba(31, 106, 82, 0.08) none repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundColor: "rgba(31, 106, 82, 0.08)"
+  style_36:
+    tw: grid static gap-3.5 gap-y-3.5 gap-x-3.5 font-normal border-0 visible m-0 p-0 overflow-visible
+    custom:
+      gridTemplateColumns: 715.344px
+      gridTemplateRows: 142px 117.5px 117.5px 183.391px
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_37:
+    tw: static font-normal leading-normal border-0 visible m-0 p-0 overflow-visible
+    custom:
+      display: list-item
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(95, 102, 94)"
+      fontSize: 14px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(95, 102, 94)"
+      borderColor: "rgb(95, 102, 94)"
+  style_38:
+    tw: block static font-normal border-0 visible m-0 pt-0 pr-0 pb-0 pl-4 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      padding: 0px 0px 0px 18px
+      paddingInlineStart: 18px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_39:
+    tw: block static font-semibold border-0 visible m-0 pt-2 pr-3 pb-2 pl-3 overflow-visible
+    custom:
+      padding: 8px 12px
+      paddingInlineStart: 12px
+      paddingInlineEnd: 12px
+      paddingBlockStart: 8px
+      paddingBlockEnd: 8px
+      color: "rgb(111, 77, 22)"
+      fontSize: 13px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(111, 77, 22)"
+      borderColor: "rgb(111, 77, 22)"
+      borderRadius: 999px
+      background: "rgba(223, 184, 77, 0.16) none repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundColor: "rgba(223, 184, 77, 0.16)"
+  style_40:
+    tw: flex static flex-wrap gap-2.5 gap-y-2.5 gap-x-2.5 font-normal border-0 visible mt-3.5 mr-0 mb-0 ml-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      margin: 14px 0px 0px
+      marginBlockStart: 14px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_41:
+    tw: grid static gap-3.5 gap-y-3.5 gap-x-3.5 font-normal border-0 visible m-0 p-0 overflow-visible
+    custom:
+      gridTemplateColumns: 350.672px 350.672px
+      gridTemplateRows: 304px
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_42:
+    tw: grid static gap-3.5 gap-y-3.5 gap-x-3.5 font-normal border-0 visible mt-3.5 mr-0 mb-0 ml-0 p-0 overflow-visible
+    custom:
+      gridTemplateColumns: 715.344px
+      gridTemplateRows: 230.5px
+      minWidth: 0px
+      minHeight: 0px
+      margin: 14px 0px 0px
+      marginBlockStart: 14px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_43:
+    tw: grid static gap-5 gap-y-5 gap-x-5 font-normal border-0 visible m-0 p-0 overflow-visible
+    custom:
+      gridTemplateColumns: 769.344px
+      gridTemplateRows: 657.297px 442.375px 728.188px 674.297px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_44:
+    tw: block relative font-normal border-0 visible m-0 pt-0 pr-0 pb-0 pl-5 overflow-visible
+    custom:
+      padding: 0px 0px 0px 20px
+      paddingInlineStart: 20px
+      top: 0px
+      right: 0px
+      bottom: 0px
+      left: 0px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_45:
+    tw: grid relative gap-3.5 gap-y-3.5 gap-x-3.5 font-normal border-0 visible m-0 pt-0 pr-0 pb-0 pl-4 overflow-visible
+    custom:
+      gridTemplateColumns: 496.656px
+      gridTemplateRows: 79.5px 79.5px
+      minWidth: 0px
+      minHeight: 0px
+      padding: 0px 0px 0px 18px
+      paddingInlineStart: 18px
+      top: 0px
+      right: 0px
+      bottom: 0px
+      left: 0px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_46:
+    tw: block static font-bold border-0 visible mt-0 mr-0 mb-2 ml-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      margin: 0px 0px 8px
+      marginBlockEnd: 8px
+      color: "rgb(31, 42, 31)"
+      fontSize: 15px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_47:
+    tw: block static font-normal border-0 visible mt-4 mr-0 mb-4 ml-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      margin: 16px 0px
+      marginBlockStart: 16px
+      marginBlockEnd: 16px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_48:
+    tw: block static font-normal border visible m-0 p-4 overflow-visible
+    custom:
+      paddingInlineStart: 18px
+      paddingInlineEnd: 18px
+      paddingBlockStart: 18px
+      paddingBlockEnd: 18px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "1px solid rgba(57, 71, 59, 0.08)"
+      borderStyle: solid
+      borderColor: "rgba(57, 71, 59, 0.08)"
+      borderRadius: 14px
+      background: "rgba(0, 0, 0, 0) linear-gradient(rgba(255, 250, 242, 0.94), rgba(250, 242, 229, 0.84)) repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundImage: "linear-gradient(rgba(255, 250, 242, 0.94), rgba(250, 242, 229, 0.84))"
+  style_49:
+    tw: grid static gap-3.5 gap-y-3.5 gap-x-3.5 font-normal border-0 visible m-0 p-0 overflow-visible
+    custom:
+      gridTemplateColumns: 250.328px 250.328px
+      gridTemplateRows: 158.5px 158.5px
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_50:
+    tw: block static font-normal border-0 visible m-0 p-0 overflow-visible
+    custom:
+      color: "rgb(95, 102, 94)"
+      fontSize: 14px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(95, 102, 94)"
+      borderColor: "rgb(95, 102, 94)"
+  style_51:
+    tw: flex static justify-between gap-3 gap-y-3 gap-x-3 font-normal border-0 visible mt-0 mr-0 mb-2.5 ml-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      margin: 0px 0px 10px
+      marginBlockEnd: 10px
+      color: "rgb(95, 102, 94)"
+      fontSize: 14px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(95, 102, 94)"
+      borderColor: "rgb(95, 102, 94)"
+  style_52:
+    tw: block static font-normal italic border-0 visible m-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+      borderRadius: 999px
+      background: "rgba(0, 0, 0, 0) linear-gradient(90deg, rgb(184, 109, 46), rgb(223, 184, 77)) repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundImage: "linear-gradient(90deg, rgb(184, 109, 46), rgb(223, 184, 77))"
+  style_53:
+    tw: block static font-normal border-0 visible m-0 p-0 overflow-hidden
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+      borderRadius: 999px
+      background: "rgba(164, 81, 63, 0.08) none repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundColor: "rgba(164, 81, 63, 0.08)"
+  style_54:
+    tw: block static font-normal border visible m-0 pt-3.5 pr-3.5 pb-4 pl-3.5 overflow-visible
+    custom:
+      padding: 14px 14px 16px
+      paddingInlineStart: 14px
+      paddingInlineEnd: 14px
+      paddingBlockStart: 14px
+      paddingBlockEnd: 16px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "1px solid rgba(164, 81, 63, 0.08)"
+      borderStyle: solid
+      borderColor: "rgba(164, 81, 63, 0.08)"
+      borderRadius: 14px
+      background: "rgba(255, 255, 255, 0.5) none repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundColor: "rgba(255, 255, 255, 0.5)"
+  style_55:
+    tw: grid static gap-3 gap-y-3 gap-x-3 font-normal border-0 visible mt-4 mr-0 mb-0 ml-0 p-0 overflow-visible
+    custom:
+      gridTemplateColumns: 514.656px
+      gridTemplateRows: 72px 72px 72px
+      minWidth: 0px
+      minHeight: 0px
+      margin: 18px 0px 0px
+      marginBlockStart: 18px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_56:
+    tw: block static font-normal border visible m-0 p-6 overflow-visible
+    custom:
+      paddingInlineStart: 26px
+      paddingInlineEnd: 26px
+      paddingBlockStart: 26px
+      paddingBlockEnd: 26px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "1px solid rgba(57, 71, 59, 0.14)"
+      borderStyle: solid
+      borderColor: "rgba(57, 71, 59, 0.14)"
+      borderRadius: 20px
+      background: "linear-gradient(rgba(255, 249, 244, 0.96), rgba(249, 239, 232, 0.88)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) linear-gradient(135deg, rgba(164, 81, 63, 0.04), rgba(0, 0, 0, 0)) repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundImage: "linear-gradient(rgba(255, 249, 244, 0.96), rgba(249, 239, 232, 0.88)), linear-gradient(135deg, rgba(164, 81, 63, 0.04), rgba(0, 0, 0, 0))"
+      backgroundSize: "auto, auto"
+      backgroundPosition: "0% 0%, 0% 0%"
+      backgroundRepeat: "repeat, repeat"
+      boxShadow: "rgba(61, 44, 16, 0.06) 0px 12px 32px 0px"
+  style_57:
+    tw: inline-flex static font-bold border-0 visible mt-0 mr-0 mb-2.5 ml-0 pt-1.5 pr-2.5 pb-1.5 pl-2.5 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      margin: 0px 0px 10px
+      padding: 6px 10px
+      marginBlockEnd: 10px
+      paddingInlineStart: 10px
+      paddingInlineEnd: 10px
+      paddingBlockStart: 6px
+      paddingBlockEnd: 6px
+      color: "rgb(31, 106, 82)"
+      fontSize: 12px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 106, 82)"
+      borderColor: "rgb(31, 106, 82)"
+      borderRadius: 999px
+      background: "rgba(31, 106, 82, 0.1) none repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundColor: "rgba(31, 106, 82, 0.1)"
+  style_58:
+    tw: grid static gap-3.5 gap-y-3.5 gap-x-3.5 font-normal border-0 visible m-0 p-0 overflow-visible
+    custom:
+      gridTemplateColumns: 250.328px 250.328px
+      gridTemplateRows: 180.5px 180.5px 180.5px
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_59:
+    tw: grid static gap-5 gap-y-5 gap-x-5 font-normal border-0 visible m-0 p-0 overflow-visible
+    custom:
+      gridTemplateColumns: 568.656px
+      gridTemplateRows: 368.008px 502.211px 575.508px 740.711px 293.719px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_60:
+    tw: grid static gap-5 gap-y-5 gap-x-5 font-normal border-0 visible mt-5 mr-0 mb-0 ml-0 p-0 overflow-visible
+    custom:
+      gridTemplateColumns: 769.344px 568.656px
+      gridTemplateRows: 2568.16px
+      minWidth: 0px
+      minHeight: 0px
+      margin: 22px 0px 0px
+      marginBlockStart: 22px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_61:
+    tw: block static font-normal leading-normal border-0 visible mt-5 mr-0 mb-0 ml-0 pt-4 pr-5 pb-4 pl-5 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      margin: 22px 0px 0px
+      padding: 18px 22px
+      marginBlockStart: 22px
+      paddingInlineStart: 22px
+      paddingInlineEnd: 22px
+      paddingBlockStart: 18px
+      paddingBlockEnd: 18px
+      color: "rgba(255, 250, 242, 0.88)"
+      fontSize: 13px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgba(255, 250, 242, 0.88)"
+      borderColor: "rgba(255, 250, 242, 0.88)"
+      borderRadius: 18px
+      background: "rgba(31, 42, 31, 0.86) none repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundColor: "rgba(31, 42, 31, 0.86)"
+  style_62:
+    tw: block static font-normal border-0 visible mt-7 mr-10 mb-14 ml-10 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      margin: 28px 40px 56px
+      marginInlineStart: 40px
+      marginInlineEnd: 40px
+      marginBlockStart: 28px
+      marginBlockEnd: 56px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+  style_63:
+    tw: block static font-normal border-0 visible m-0 p-0 overflow-visible
+    custom:
+      minWidth: 0px
+      minHeight: 0px
+      color: "rgb(31, 42, 31)"
+      fontSize: 16px
+      fontFamily: "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+      textAlign: start
+      textOverflow: clip
+      border: "0px none rgb(31, 42, 31)"
+      borderColor: "rgb(31, 42, 31)"
+      background: "radial-gradient(circle at 0% 0%, rgba(223, 184, 77, 0.24), rgba(0, 0, 0, 0) 28%) repeat scroll 0% 0% / auto padding-box border-box, radial-gradient(circle at 100% 0%, rgba(31, 106, 82, 0.18), rgba(0, 0, 0, 0) 30%) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) linear-gradient(rgb(247, 241, 232) 0%, rgb(239, 230, 215) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+      backgroundImage: "radial-gradient(circle at 0% 0%, rgba(223, 184, 77, 0.24), rgba(0, 0, 0, 0) 28%), radial-gradient(circle at 100% 0%, rgba(31, 106, 82, 0.18), rgba(0, 0, 0, 0) 30%), linear-gradient(rgb(247, 241, 232) 0%, rgb(239, 230, 215) 100%)"
+      backgroundSize: "auto, auto, auto"
+      backgroundPosition: "0% 0%, 0% 0%, 0% 0%"
+      backgroundRepeat: "repeat, repeat, repeat"
